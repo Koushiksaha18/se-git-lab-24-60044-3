@@ -1,0 +1,9 @@
+T-01: Staff Login
+
+As a staff member,
+I want to log in using a valid username and password,
+So that I can access the staff dashboard.
+
+Acceptance Criteria:
+1. Valid credentials open the staff dashboard.
+2. Invalid credentials are rejected.
