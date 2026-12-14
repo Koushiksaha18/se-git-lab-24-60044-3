@@ -1,0 +1,12 @@
+T-02: View Bus Information
+
+As a staff member,
+I want to view bus information,
+So that I can check the details of available buses.
+
+Acceptance Criteria:
+1. Access Bus Information.
+2. Display available bus information.
+3. View each bus's details.
+4. Display organized and readable information.
+5. Show a message when no buses are available.
