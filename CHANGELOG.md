@@ -2,3 +2,9 @@
 
 \- Added staff login feature.
 
+
+
+\## T-02
+
+\- Added bus information feature.
+
